@@ -3,8 +3,6 @@
 A visual, interactive simulation of a single-car elevator serving an 8-floor
 building. Built with React, TypeScript, Vite, and Tailwind CSS.
 
-![Elevator Simulator](image.png)
-
 ## Features
 
 - **Building view** — 8 floor landings stacked in a shaft, each with its own
@@ -119,3 +117,7 @@ bug, upgrading back to Vite 8 should work fine.
   `ElevatorCar` to compute its vertical position).
 - **Timing** — adjust `MOVE_MS`, `DOOR_ANIM_MS`, `DOOR_HOLD_MS` in
   `useElevator.ts`.
+
+## License
+
+[GPL-3.0](LICENSE)
